@@ -1,0 +1,37 @@
+task,label,visit,arm,first_attempt,assessed
+1,Auditory orienting (RJA),T1,Training,11,20
+1,Auditory orienting (RJA),T1,Sham,14,21
+1,Auditory orienting (RJA),T2,Training,16,19
+1,Auditory orienting (RJA),T2,Sham,10,19
+1,Auditory orienting (RJA),T3,Training,16,19
+1,Auditory orienting (RJA),T3,Sham,9,21
+2,Following the avatar’s head turn (RJA),T1,Training,7,20
+2,Following the avatar’s head turn (RJA),T1,Sham,5,21
+2,Following the avatar’s head turn (RJA),T2,Training,16,19
+2,Following the avatar’s head turn (RJA),T2,Sham,9,19
+2,Following the avatar’s head turn (RJA),T3,Training,16,19
+2,Following the avatar’s head turn (RJA),T3,Sham,8,21
+3,Visual tracking (RJA),T1,Training,9,20
+3,Visual tracking (RJA),T1,Sham,13,21
+3,Visual tracking (RJA),T2,Training,18,19
+3,Visual tracking (RJA),T2,Sham,14,19
+3,Visual tracking (RJA),T3,Training,19,19
+3,Visual tracking (RJA),T3,Sham,18,21
+4,Requesting an action (IJA),T1,Training,5,20
+4,Requesting an action (IJA),T1,Sham,7,21
+4,Requesting an action (IJA),T2,Training,17,19
+4,Requesting an action (IJA),T2,Sham,11,19
+4,Requesting an action (IJA),T3,Training,17,19
+4,Requesting an action (IJA),T3,Sham,10,21
+5,Prompted attention sharing (IJA),T1,Training,4,20
+5,Prompted attention sharing (IJA),T1,Sham,3,21
+5,Prompted attention sharing (IJA),T2,Training,18,19
+5,Prompted attention sharing (IJA),T2,Sham,8,19
+5,Prompted attention sharing (IJA),T3,Training,16,19
+5,Prompted attention sharing (IJA),T3,Sham,8,21
+6,Attracting the avatar’s attention (IJA),T1,Training,4,20
+6,Attracting the avatar’s attention (IJA),T1,Sham,2,21
+6,Attracting the avatar’s attention (IJA),T2,Training,17,19
+6,Attracting the avatar’s attention (IJA),T2,Sham,6,19
+6,Attracting the avatar’s attention (IJA),T3,Training,15,19
+6,Attracting the avatar’s attention (IJA),T3,Sham,8,21
