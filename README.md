@@ -24,10 +24,11 @@ assessed at baseline (T1), post-intervention (T2, week 5) and follow-up (T3, wee
 ## Repository layout
 
 ```
-data/       de-identified participant-level data (see Data section)
-scripts/    public-data reproduction scripts and redacted, publication-adapted archival scripts
-results/    every result file behind Tables 1-6 and S2.1-S2.3
-docs/       codebook and de-identification note
+data/       De-identified participant-level data
+scripts/    Primary reproduction and archival analysis scripts
+results/    Results underlying Tables 5–7, 9, 10 and S2.1–S2.3
+docs/       Codebook and de-identification documentation
+r3/         Additional analyses and aggregate results for Tables 2, 3, 8 and S2.4
 ```
 
 ## Reproducing the primary analysis
@@ -54,6 +55,27 @@ The stratified permutation and multiplicity analyses can be regenerated from
 the deposited data using:
 
 `python scripts/original/fs06_permutation_multiplicity.py`
+
+## Additional sensitivity analyses and descriptive results
+
+The `r3/` directory contains additional analyses and descriptive
+summaries prepared during manuscript revision.
+
+These include:
+
+- Stratified permutation tests with 100,000 permutations for
+  all 16 outcomes and 32 treatment contrasts.
+- Sensitivity analyses accounting for school effects.
+- Negative-binomial and ordinal model summaries.
+- Aggregate results for school allocation, session delivery,
+  safety and first-attempt success on individual JAST tasks.
+
+The expanded permutation analyses supersede the earlier
+permutation results retained for archival purposes.
+
+See [r3/README.md](r3/README.md) for reproduction instructions,
+software requirements and data availability limitations.
+
 
 ## Deviations from the protocol
 
